@@ -1,0 +1,110 @@
+:root {
+  /* COLORS */
+
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #111111;
+  --bg-card: #1a1a1a;
+
+  --gold-primary: #d4a017;
+  --gold-secondary: #f5c542;
+
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+
+  --border-color: #2a2a2a;
+
+  --hover-color: #242424;
+
+  --success-color: #22c55e;
+  --success-bg: rgba(34, 197, 94, 0.15);
+
+  --danger-color: #ef4444;
+
+  --blue-color: #60a5fa;
+
+  --blue-bg: rgba(59, 130, 246, 0.15);
+
+  --warning-color: #facc15;
+
+  --warning-bg: rgba(250, 204, 21, 0.15);
+
+  --toggle-bg: #444444;
+
+  --toggle-active: #d4a017;
+
+  --danger-bg: rgba(239, 68, 68, 0.15);
+
+  /* SHADOW */
+
+  --gold-shadow: 0 0 20px rgba(212, 160, 23, 0.25);
+
+  /* TRANSITION */
+
+  --transition: 0.3s ease;
+}
+
+/* RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML */
+
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+
+/* BODY */
+
+body {
+  background: var(--bg-primary);
+
+  color: var(--text-primary);
+
+  font-family: sans-serif;
+
+  overflow-x: hidden;
+}
+
+/* IMAGES */
+
+img {
+  width: 100%;
+  display: block;
+}
+
+/* BUTTON */
+
+button {
+  border: none;
+  outline: none;
+
+  cursor: pointer;
+
+  font-family: inherit;
+}
+
+/* INPUT */
+
+input {
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+/* LINK */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* LIST */
+
+ul {
+  list-style: none;
+}

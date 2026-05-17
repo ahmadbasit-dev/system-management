@@ -1,0 +1,21 @@
+.dashboard {
+  width: 100%;
+}
+
+/* GRID */
+
+.stats-grid {
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+
+  .stats-grid {
+    flex-direction: column;
+  }
+
+}

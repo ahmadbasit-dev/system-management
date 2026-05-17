@@ -1,0 +1,96 @@
+.finance-page {
+  width: 100%;
+}
+
+/* HEADER */
+
+.finance-header {
+  margin-bottom: 30px;
+}
+
+.finance-header h1 {
+  font-size: 32px;
+
+  margin-bottom: 8px;
+}
+
+.finance-header p {
+  color: var(--text-secondary);
+}
+
+/* STATS */
+
+.finance-stats {
+  display: flex;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+}
+
+/* TRANSACTIONS */
+
+.transactions-card {
+  margin-top: 30px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 20px;
+
+  padding: 25px;
+}
+
+/* HEADER */
+
+.transactions-header {
+  margin-bottom: 25px;
+}
+
+/* LIST */
+
+.transactions-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+/* ITEM */
+
+.transaction-item {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 15px;
+
+  border-bottom: 1px solid var(--border-color);
+}
+
+.transaction-item h4 {
+  margin-bottom: 5px;
+}
+
+.transaction-item p {
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
+
+/* STATUS */
+
+.income {
+  color: var(--success-color);
+
+  font-weight: bold;
+}
+
+.expense {
+  color: var(--danger-color);
+
+  font-weight: bold;
+}

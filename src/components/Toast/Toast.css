@@ -1,0 +1,108 @@
+.toast-container {
+  position: fixed;
+
+  top: 25px;
+  right: 25px;
+
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 15px;
+}
+
+.toast {
+  min-width: 320px;
+
+  padding: 16px 18px;
+
+  border-radius: 18px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+
+  backdrop-filter: blur(10px);
+}
+
+.toast-left {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+}
+
+.toast-icon {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+.toast p {
+  color: var(--text-primary);
+
+  font-size: 1.4rem;
+
+  font-weight: 500;
+}
+
+.toast-close {
+  background: transparent;
+
+  color: var(--text-secondary);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  transition: var(--transition);
+}
+
+.toast-close:hover {
+  color: white;
+
+  transform: scale(1.1);
+}
+
+/* SUCCESS */
+
+.toast-success {
+  border-left: 4px solid var(--success-color);
+}
+
+.toast-success .toast-icon {
+  color: var(--success-color);
+}
+
+/* ERROR */
+
+.toast-error {
+  border-left: 4px solid var(--danger-color);
+}
+
+.toast-error .toast-icon {
+  color: var(--danger-color);
+}
+
+/* WARNING */
+
+.toast-warning {
+  border-left: 4px solid var(--gold-primary);
+}
+
+.toast-warning .toast-icon {
+  color: var(--gold-primary);
+}

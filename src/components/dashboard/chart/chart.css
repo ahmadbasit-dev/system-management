@@ -1,0 +1,34 @@
+.chart-card {
+  margin-top: 30px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 20px;
+
+  padding: 25px;
+}
+
+/* HEADER */
+
+.chart-header {
+  margin-bottom: 20px;
+}
+
+.chart-header h2 {
+  color: var(--text-primary);
+
+  margin-bottom: 5px;
+}
+
+.chart-header p {
+  color: var(--text-secondary);
+}
+
+/* CHART */
+
+.chart-wrapper {
+  width: 100%;
+  height: 350px;
+}

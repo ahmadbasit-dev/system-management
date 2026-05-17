@@ -1,0 +1,228 @@
+/* TABLE CONTAINER */
+
+.members-table-container {
+  margin-top: 30px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  overflow-x: auto;
+}
+
+/* TABLE */
+
+.members-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1200px;
+}
+
+/* HEAD */
+
+.members-table thead {
+  background: var(--table-head-bg);
+}
+
+.members-table th {
+  padding: 20px;
+  text-align: left;
+  color: var(--gold-primary);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* BODY */
+
+.members-table td {
+  padding: 20px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.members-table tbody tr {
+  transition: var(--transition);
+}
+
+.members-table tbody tr:hover {
+  background: var(--table-row-hover);
+}
+
+/* MEMBER */
+
+.member-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.member-info img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--gold-primary);
+}
+
+.member-info h4 {
+  color: var(--text-primary);
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.member-info p {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+/* BADGES */
+
+.plan-badge,
+.workout-badge {
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.plan-badge {
+  background: var(--blue-bg);
+  color: var(--blue-color);
+}
+
+.workout-badge {
+  background: var(--gold-bg);
+  color: var(--gold-primary);
+}
+
+/* STATUS */
+
+.status {
+  padding: 7px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.active-status {
+  background: var(--success-bg);
+  color: var(--success-color);
+}
+
+.inactive-status {
+  background: var(--danger-bg);
+  color: var(--danger-color);
+}
+
+/* REMAINING */
+
+.remaining-safe {
+  color: var(--success-color) !important;
+  font-weight: bold;
+}
+
+.remaining-warning {
+  color: var(--gold-primary) !important;
+  font-weight: bold;
+}
+
+.remaining-danger {
+  color: var(--danger-color) !important;
+  font-weight: bold;
+}
+
+/* TOGGLE */
+
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 55px;
+  height: 30px;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background: var(--toggle-bg);
+  border-radius: 999px;
+  transition: var(--transition);
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  left: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background: var(--text-primary);
+  transition: var(--transition);
+}
+
+.toggle-switch input:checked + .slider {
+  background: var(--toggle-active);
+}
+
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(25px);
+}
+
+/* ACTIONS */
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.edit-btn {
+  background: var(--blue-bg);
+  color: var(--blue-color);
+}
+
+.edit-btn:hover {
+  transform: translateY(-3px);
+}
+
+.delete-btn {
+  background: var(--danger-bg);
+  color: var(--danger-color);
+}
+
+.delete-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* FEE */
+
+.fee-cell {
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .members-table {
+    min-width: 1100px;
+  }
+}

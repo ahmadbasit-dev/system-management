@@ -1,0 +1,68 @@
+.activity-card {
+  margin-top: 30px;
+
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-color);
+
+  border-radius: 20px;
+
+  padding: 25px;
+}
+
+/* HEADER */
+
+.activity-header {
+  margin-bottom: 25px;
+}
+
+.activity-header h2 {
+  color: var(--text-primary);
+}
+
+/* LIST */
+
+.activity-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+/* ITEM */
+
+.activity-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+/* DOT */
+
+.activity-dot {
+  width: 14px;
+  height: 14px;
+
+  border-radius: 50%;
+
+  background: var(--gold-primary);
+
+  box-shadow: 0 0 15px var(--gold-primary);
+}
+
+/* INFO */
+
+.activity-info h4 {
+  color: var(--text-primary);
+
+  margin-bottom: 5px;
+}
+
+.activity-info p {
+  color: var(--text-secondary);
+
+  font-size: 14px;
+}
